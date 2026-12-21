@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Русалочка – автокомплекс в Томске: мойка, шиномонтаж, сервис</title>
+<meta name="description" content="Автокомплекс «Русалочка» на Буяновском, 16/1: автомойка, шиномонтаж, автосервис и автозапчасти. Предварительная запись по телефону. Рейтинг 4,3 на Яндекс.Картах.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Русалочка – мойка, шиномонтаж и сервис в одном дворе">
+<meta property="og:description" content="Автокомплекс на Буяновском, 16/1 в Томске. Автомойка, шиномонтаж, автосервис и автозапчасти. Запись по телефону.">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e7b21a'/%3E%3Cpath d='M6 19c3-4 6-4 9 0s6 4 9 0' fill='none' stroke='%231a1712' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar" data-topbar>
+  <div class="topbar-inner wrap">
+    <a class="brand" href="#top" aria-label="Русалочка, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 14c3-4 6-4 9 0s6 4 9 0M3 9c3-4 6-4 9 0s6 4 9 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">Русалочка<small>автокомплекс</small></span>
+    </a>
+    <nav class="nav" aria-label="Разделы страницы">
+      <a href="#services">Сервисы</a>
+      <a href="#prices">Цены</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#location">Как найти</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="topbar-phone" href="tel:+73822421494">42-14-94</a>
+      <a class="btn btn--small" href="#booking">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Томск · Буяновский пер., 16/1</p>
+      <h1>Мойка, шиномонтаж и сервис <em>в одном дворе</em></h1>
+      <p class="lead">Автокомплекс «Русалочка»: автомойка, шиномонтаж, автосервис и автозапчасти. Предварительная запись – по телефону, Viber – в контактах.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#booking">Записаться</a>
+        <a class="btn btn--ghost" href="tel:+73822421494">+7 (3822) 42-14-94</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>4,3</b><span>рейтинг на Яндекс.Картах</span></li>
+        <li><b>68</b><span>отзывов</span></li>
+        <li><b>4</b><span>моечные зоны</span></li>
+        <li><b>08:00–23:00</b><span>ежедневно</span></li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="assets/hero.jpg" alt="Въезд в автокомплекс «Русалочка»: арка с вывеской и жёлтый корпус во дворе" fetchpriority="high">
+      <figcaption><span>Въезд с Буяновского переулка</span><span>42-14-94</span></figcaption>
+      <div class="rating-badge"><b>4,3</b><span>68 отзывов<br>на Яндекс.Картах</span></div>
+    </figure>
+  </section>
+
+  <section class="booking wrap" id="booking" aria-labelledby="booking-title">
+    <div class="booking-intro">
+      <p class="eyebrow">Окна записи</p>
+      <h2 id="booking-title">Выберите услугу, день и время</h2>
+      <p>Соберём заявку и откроем Viber или позвоним. Это демо-окна: время подтвердит администратор.</p>
+      <p class="booking-note">Предварительная запись отмечена на карточке. Онлайн-календаря у комплекса нет.</p>
+    </div>
+    <form class="booking-form" id="booking-form">
+      <fieldset>
+        <legend>Услуга</legend>
+        <div class="chips" data-services>
+          <label class="chip"><input type="radio" name="service" value="Мойка" checked><span>Мойка</span><small>кузов 370–500 ₽</small></label>
+          <label class="chip"><input type="radio" name="service" value="Шиномонтаж"><span>Шиномонтаж</span></label>
+          <label class="chip"><input type="radio" name="service" value="Автосервис"><span>Автосервис</span></label>
+          <label class="chip"><input type="radio" name="service" value="Автозапчасти"><span>Автозапчасти</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>День</legend>
+        <div class="chips" data-days></div>
+      </fieldset>
+      <fieldset>
+        <legend>Время</legend>
+        <div class="chips" data-times></div>
+      </fieldset>
+      <div class="booking-message">
+        <span>Заявка</span>
+        <p data-message></p>
+      </div>
+      <div class="booking-actions">
+        <a class="btn" href="tel:+73822421494" data-call>Позвонить</a>
+        <button class="btn btn--ghost" type="button" data-viber>Скопировать и открыть Viber</button>
+      </div>
+      <p class="booking-status" data-status hidden></p>
+    </form>
+  </section>
+
+  <section class="section wrap" id="services">
+    <header class="section-head">
+      <p class="eyebrow">Один двор – четыре сервиса</p>
+      <h2>Всё рядом, на Буяновском, 16/1</h2>
+      <p>На карточке и вывесках: автомойка, шиномонтаж, автосервис и автозапчасти. Клиенты в отзывах отмечают, что всё можно решить в одном месте.</p>
+    </header>
+    <div class="service-grid">
+      <article class="service-card">
+        <figure><img src="assets/wash.jpg" alt="Белый автомобиль в пене в боксе автомойки"><span>01</span></figure>
+        <div class="service-body">
+          <h3>Автомойка</h3>
+          <p>Ручная мойка, 4 моечные зоны. Кузов – 370–500 ₽ по данным карточки.</p>
+          <a class="text-link" href="#booking" data-service-link="Мойка">Записаться на мойку →</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <figure><img src="assets/tire.jpg" alt="Грязное колесо крупным планом"><span>02</span></figure>
+        <div class="service-body">
+          <h3>Шиномонтаж</h3>
+          <p>Прокатка дисков и шиповка шин отмечены на карточке. Стоимость по радиусу уточняйте по телефону.</p>
+          <a class="text-link" href="#booking" data-service-link="Шиномонтаж">Записаться на шиномонтаж →</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <figure><img src="assets/service.jpg" alt="Корпус автосервиса и автозапчастей зимой"><span>03</span></figure>
+        <div class="service-body">
+          <h3>Автосервис</h3>
+          <p>Диагностика, замена масла, развал-схождение, ремонт ходовой, тормозов, двигателя и АКПП. 16 позиций из раздела «Товары и услуги» – в прайсе ниже.</p>
+          <a class="text-link" href="#booking" data-service-link="Автосервис">Записаться в сервис →</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <figure><img src="assets/yard.jpg" alt="Двор автокомплекса: слева вход в автозапчасти, в центре корпус автомойки"><span>04</span></figure>
+        <div class="service-body">
+          <h3>Автозапчасти</h3>
+          <p>Магазин запчастей на территории комплекса, вход слева во дворе. Наличие и цену уточняйте по телефону.</p>
+          <a class="text-link" href="tel:+73822421494">Уточнить наличие →</a>
+        </div>
+      </article>
+    </div>
+    <p class="note">Цены на шиномонтаж, сервис и химчистку на карточке не указаны: уточняйте по телефону.</p>
+  </section>
+
+  <section class="section wrap" id="prices">
+    <header class="section-head">
+      <p class="eyebrow">Цены</p>
+      <h2>Что известно по карточке</h2>
+      <p>Цены ниже – из карточки Яндекс.Карт. Раздел «Товары и услуги» помечен «Давно не обновлялось»: перед визитом уточните по телефону.</p>
+    </header>
+    <div class="price-grid">
+      <article class="price-card price-card--accent">
+        <h3>Мойка</h3>
+        <ul class="price-list">
+          <li><span>Мойка кузова, ручная</span><b>370–500 ₽</b></li>
+          <li><span>Химчистка салона</span><b>уточнить</b></li>
+          <li><span>Защитный воск</span><b>уточнить</b></li>
+          <li><span>Чернение резины</span><b>уточнить</b></li>
+        </ul>
+        <p class="price-note">В шапке карточки: «Кузов: от 370 ₽».</p>
+      </article>
+      <article class="price-card">
+        <h3>Диагностика и работы</h3>
+        <ul class="price-list price-list--two">
+          <li><span>Система впрыска</span><b>950 ₽</b></li>
+          <li><span>Тормозная система</span><b>700 ₽</b></li>
+          <li><span>Система зажигания</span><b>550 ₽</b></li>
+          <li><span>Автокондиционер</span><b>480 ₽</b></li>
+          <li><span>Топливная система</span><b>450 ₽</b></li>
+          <li><span>Катализатор</span><b>450 ₽</b></li>
+          <li><span>Давление масла в ДВС</span><b>400 ₽</b></li>
+          <li><span>Ходовая часть</span><b>400 ₽</b></li>
+          <li><span>Свет фар</span><b>400 ₽</b></li>
+          <li><span>Лямбда-зонд</span><b>350 ₽</b></li>
+          <li><span>Контроль СО</span><b>300 ₽</b></li>
+          <li><span>Мойка двигателя</span><b>300 ₽</b></li>
+          <li><span>Угол зажигания</span><b>300 ₽</b></li>
+          <li><span>Электрооборудование</span><b>250 ₽</b></li>
+          <li><span>Сброс сервисных функций</span><b>120 ₽</b></li>
+          <li><span>Измерение компрессии</span><b>100 ₽</b></li>
+        </ul>
+        <p class="price-note">16 позиций из раздела «Товары и услуги».</p>
+      </article>
+      <article class="price-card">
+        <h3>Шиномонтаж и сервис</h3>
+        <ul class="price-list">
+          <li><span>Шиномонтаж по радиусу</span><b>уточнить</b></li>
+          <li><span>Прокатка дисков</span><b>уточнить</b></li>
+          <li><span>Шиповка шин</span><b>уточнить</b></li>
+          <li><span>Развал-схождение</span><b>уточнить</b></li>
+          <li><span>Замена масла и ремонт</span><b>уточнить</b></li>
+        </ul>
+        <p class="price-note">Цен на эти услуги в карточке нет.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="photos">
+    <header class="section-head">
+      <p class="eyebrow">Фото</p>
+      <h2>Как выглядит комплекс</h2>
+      <p>Снимки с карточки Яндекс.Карт: двор, автомойка, шиномонтаж и въезд.</p>
+    </header>
+    <div class="gallery">
+      <figure class="g-wide"><img src="assets/wash-building.jpg" alt="Жёлтый корпус автомойки с вывеской «Автомойка»"><figcaption>Корпус автомойки</figcaption></figure>
+      <figure class="g-tall"><img src="assets/wash-front.jpg" alt="Жёлтый корпус автомойки с двумя воротами"><figcaption>Автомойка</figcaption></figure>
+      <figure class="g-third"><img src="assets/tire.jpg" alt="Колесо крупным планом"><figcaption>Шиномонтаж</figcaption></figure>
+      <figure class="g-third"><img src="assets/wash.jpg" alt="Белый автомобиль в пене"><figcaption>Мойка кузова</figcaption></figure>
+      <figure class="g-third"><img src="assets/yard.jpg" alt="Двор автокомплекса: корпус автомойки и вход в автозапчасти"><figcaption>Двор: автомойка и автозапчасти</figcaption></figure>
+      <figure class="g-full"><img src="assets/entrance.jpg" alt="Арка входа с вывеской «Русалочка» и адресом"><figcaption>Въезд с Буяновского переулка</figcaption></figure>
+    </div>
+    <p class="note">Фото с карточки на Яндекс.Картах.</p>
+  </section>
+
+  <section class="section wrap" id="reviews">
+    <header class="section-head reviews-head">
+      <div>
+        <p class="eyebrow">Отзывы</p>
+        <h2>4,3 на Яндекс.Картах</h2>
+      </div>
+      <div class="reviews-summary">
+        <span class="stars" style="--rating:4.3" aria-label="Рейтинг 4,3 из 5"></span>
+        <b>68 отзывов</b>
+        <a href="https://yandex.ru/maps/org/rusalochka/1766197854/reviews/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах →</a>
+      </div>
+    </header>
+    <div class="review-grid">
+      <blockquote class="review">
+        <p>«Хорошая, качественная мойка. Существует предварительная запись, что очень удобно. Персонал вежливый и приветливый. Мойщики работают аккуратно, не торопясь. Делают работу тщательно. Внутри есть удобное место для ожидания. Пользуюсь мойкой давно и регулярно. Всем рекомендую.»</p>
+        <footer><b>Андрей Кацубо</b> · 21 ноября 2022</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«записался, приехал в назначенное время, все отлично!»</p>
+        <footer><b>Рафаэль</b> · 30 апреля 2025</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«Замена комплекта ГРМ. Быстро и качественно. Отдельное спасибо сотруднику Виктор. Подсказал что ещё необходимо обслужить.»</p>
+        <footer><b>Валентин</b> · 26 апреля 2024</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«Отличное место где можно помыть машину починить её а так же поменять резину и отбалансировать её персонал всегда отзывчивый ставлю им 5+»</p>
+        <footer><b>Владимир И.</b> · 4 декабря 2023</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«Отличная мойка и автосервис. Магазин запчастей и шиномонтаж. Все и сразу в одном месте и в центре города. Очень рекомендую.»</p>
+        <footer><b>Константин Блинков</b> · 13 апреля 2021</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="location wrap" id="location">
+    <div class="location-card">
+      <div class="location-copy">
+        <p class="eyebrow">Как найти</p>
+        <h2>Буяновский пер., 16/1</h2>
+        <p>Въезд во двор – через арку с вывеской «Русалочка» и телефоном 42-14-94. На территории – автомойка, шиномонтаж, автосервис и автозапчасти.</p>
+        <dl class="contacts">
+          <div><dt>Адрес</dt><dd>Томск, Буяновский пер., 16/1</dd></div>
+          <div><dt>Часы</dt><dd>Ежедневно, 08:00–23:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+73822421494">+7 (3822) 42-14-94</a></dd></div>
+          <div><dt>Viber</dt><dd><a href="https://viber.click/83822421494" target="_blank" rel="noopener">Написать в Viber</a></dd></div>
+        </dl>
+        <div class="location-actions">
+          <a class="btn" href="tel:+73822421494">Позвонить</a>
+          <a class="btn btn--ghost" href="https://yandex.ru/maps/org/rusalochka/1766197854/" target="_blank" rel="noopener">Открыть на карте</a>
+        </div>
+      </div>
+      <figure class="location-media">
+        <img src="assets/entrance.jpg" alt="Арка входа в автокомплекс «Русалочка»">
+        <figcaption>Въезд с Буяновского переулка</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <header class="section-head">
+      <p class="eyebrow">Вопросы</p>
+      <h2>Коротко</h2>
+    </header>
+    <div class="faq">
+      <details>
+        <summary>Как записаться?</summary>
+        <p>Позвоните по телефону +7 (3822) 42-14-94. Предварительная запись отмечена на карточке; Viber указан в контактах.</p>
+      </details>
+      <details>
+        <summary>Есть ли шиномонтаж?</summary>
+        <p>Да, шиномонтаж отмечен на карточке. Дополнительно указаны прокатка дисков и шиповка шин.</p>
+      </details>
+      <details>
+        <summary>Сколько стоит мойка?</summary>
+        <p>Мойка кузова – 370–500 ₽ по данным карточки. Актуальную цену уточняйте у администратора.</p>
+      </details>
+      <details>
+        <summary>Можно оплатить картой?</summary>
+        <p>Да, оплата картой отмечена на карточке. Также указаны парковка и Wi-Fi.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner wrap">
+    <div class="footer-brand">Русалочка<span>автокомплекс · Томск</span></div>
+    <p>Буяновский пер., 16/1 · ежедневно 08:00–23:00 · <a href="tel:+73822421494">42-14-94</a></p>
+    <p class="footer-note">Демонстрационная страница по данным карточки Яндекс.Карт (срез 07.12.2026, проверено 19.12.2026). Цены и часы уточняйте у администратора.</p>
+  </div>
+</footer>
+
+<nav class="mobile-dock" aria-label="Быстрая связь">
+  <a class="btn btn--ghost" href="tel:+73822421494">Позвонить</a>
+  <a class="btn" href="#booking">Записаться</a>
+</nav>
+
+<script src="app.js" defer></script>
+</body>
+</html>
